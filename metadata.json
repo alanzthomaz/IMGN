@@ -1,0 +1,6 @@
+{
+  "name": "IMGN: Immune Memory Graph Network",
+  "description": "A Bio-Inspired Continual-Learning Intrusion Detection System featuring dynamic graph embeddings, autoencoder self-model, 3-tier affinity maturation immune memory, and benchmark suite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
